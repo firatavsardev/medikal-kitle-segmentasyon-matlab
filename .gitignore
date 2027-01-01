@@ -1,0 +1,10 @@
+# GitHub 100 MB dosya sinirini asan buyuk MAT ciktisi (main_pipeline.m calisinca yeniden uretilir)
+results/segmentation_results.mat
+
+# Python / OS / Office gecici dosyalari
+__pycache__/
+*.pyc
+*.pyo
+Thumbs.db
+.DS_Store
+~$*.docx

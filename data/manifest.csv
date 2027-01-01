@@ -1,0 +1,16 @@
+id,image_file,mask_file,source_dataset,patient_id,original_file,tumor_pixel_ratio
+mri_01,data/images/mri_01.png,data/masks/mri_01_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_CS_4941_19960909,TCGA_CS_4941_19960909_12.tif,0.040375
+mri_02,data/images/mri_02.png,data/masks/mri_02_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_CS_4944_20010208,TCGA_CS_4944_20010208_12.tif,0.059677
+mri_03,data/images/mri_03.png,data/masks/mri_03_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_CS_6666_20011109,TCGA_CS_6666_20011109_20.tif,0.060745
+mri_04,data/images/mri_04.png,data/masks/mri_04_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_CS_6669_20020102,TCGA_CS_6669_20020102_14.tif,0.042206
+mri_05,data/images/mri_05.png,data/masks/mri_05_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_DU_6404_19850629,TCGA_DU_6404_19850629_33.tif,0.028854
+mri_06,data/images/mri_06.png,data/masks/mri_06_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_DU_7302_19911203,TCGA_DU_7302_19911203_21.tif,0.023941
+mri_07,data/images/mri_07.png,data/masks/mri_07_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_DU_8167_19970402,TCGA_DU_8167_19970402_17.tif,0.048264
+mri_08,data/images/mri_08.png,data/masks/mri_08_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_DU_A5TP_19970614,TCGA_DU_A5TP_19970614_28.tif,0.026917
+mri_09,data/images/mri_09.png,data/masks/mri_09_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_DU_A5TS_19970726,TCGA_DU_A5TS_19970726_18.tif,0.052521
+mri_10,data/images/mri_10.png,data/masks/mri_10_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_FG_5962_20000626,TCGA_FG_5962_20000626_32.tif,0.046844
+mri_11,data/images/mri_11.png,data/masks/mri_11_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_FG_6689_20020326,TCGA_FG_6689_20020326_28.tif,0.067673
+mri_12,data/images/mri_12.png,data/masks/mri_12_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_FG_8189_20030516,TCGA_FG_8189_20030516_28.tif,0.049026
+mri_13,data/images/mri_13.png,data/masks/mri_13_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_HT_7475_19970918,TCGA_HT_7475_19970918_23.tif,0.044479
+mri_14,data/images/mri_14.png,data/masks/mri_14_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_HT_7684_19950816,TCGA_HT_7684_19950816_18.tif,0.075089
+mri_15,data/images/mri_15.png,data/masks/mri_15_mask.png,"TCGA-LGG Brain MRI (Buda et al., 2019; DOI:10.1016/j.compbiomed.2019.05.002)",TCGA_HT_7694_19950404,TCGA_HT_7694_19950404_12.tif,0.085556
